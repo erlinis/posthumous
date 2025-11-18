@@ -1,0 +1,37 @@
+{
+  "name": "posthumous",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Slack Bolt app + worker that ingests a severe-incident channel and generates a blameless postmortem draft with AI.",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node --env-file=.env.dev.local --watch src/index.js",
+    "start": "node src/index.js",
+    "worker": "node src/worker.js",
+    "lint": "eslint .",
+    "format": "prettier -w ."
+  },
+  "engines": {
+    "node": "22.18.0"
+  },
+  "packageManager": "pnpm@10.15.0",
+  "dependencies": {
+    "@slack/bolt": "^4.4.0",
+    "@slack/web-api": "^7.4.0",
+    "axios": "^1.7.3",
+    "express": "^5.1.0",
+    "pino": "^9.3.2",
+    "pino-pretty": "^13.1.1",
+    "sqlite3": "^5.1.7",
+    "zod": "^4.1.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.37.0",
+    "eslint": "^9.9.1",
+    "eslint-config-prettier": "^10.1.8",
+    "globals": "^16.4.0",
+    "prettier": "^3.3.3"
+  },
+  "license": "MIT"
+}
